@@ -37,4 +37,6 @@ Giới thiệu các lệnh Git cơ bản cho Thu Kim
 12. git remote -v
 	 - Hiển thị remote repository và URL tương ứng.
 
+13. Các quy tắc cơ bản làm việc với git
+
 Lưu ý: Thực hành thường xuyên để nắm vững luồng làm việc cơ bản với Git.
