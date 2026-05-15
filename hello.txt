@@ -1,5 +1,5 @@
 
-Giới thiệu các lệnh Git cơ bản
+Giới thiệu các lệnh Git cơ bản cho Thu Kim
 
 1. git init
 	- Khởi tạo một repository Git mới trong thư mục hiện tại.
