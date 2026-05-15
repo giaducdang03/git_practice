@@ -1,0 +1,40 @@
+
+Giới thiệu các lệnh Git cơ bản
+
+1. git init
+	- Khởi tạo một repository Git mới trong thư mục hiện tại.
+
+2. git clone <url>
+	- Sao chép một repository từ remote về máy local.
+
+3. git status
+	- Kiểm tra trạng thái các thay đổi trong working directory và staging area.
+
+4. git add <file>
+	- Thêm file vào staging area để chuẩn bị commit.
+
+5. git commit -m "message"
+	- Lưu các thay đổi đã stage vào lịch sử với thông điệp mô tả.
+
+6. git push [remote] [branch]
+	- Đẩy commit từ local lên remote repository.
+
+7. git pull [remote] [branch]
+	- Lấy và hợp nhất thay đổi từ remote về local.
+
+8. git branch
+	- Liệt kê, tạo hoặc xóa các nhánh.
+
+9. git checkout <branch|commit>
+	- Chuyển sang nhánh hoặc commit cụ thể.
+
+10. git merge <branch>
+	 - Hợp nhất nhánh vào nhánh hiện tại.
+
+11. git log
+	 - Xem lịch sử commit.
+
+12. git remote -v
+	 - Hiển thị remote repository và URL tương ứng.
+
+Lưu ý: Thực hành thường xuyên để nắm vững luồng làm việc cơ bản với Git.
