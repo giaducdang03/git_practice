@@ -39,6 +39,8 @@ Giới thiệu các lệnh Git cơ bản cho Thu Kim
 
 13. Các quy tắc cơ bản làm việc với git
 
+14. Authentication
+
 14. Đây là feature payment
 
 Lưu ý: Thực hành thường xuyên để nắm vững luồng làm việc cơ bản với Git.
