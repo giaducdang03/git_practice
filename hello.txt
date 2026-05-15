@@ -43,4 +43,6 @@ Giới thiệu các lệnh Git cơ bản cho Thu Kim
 
 14. Đây là feature payment
 
+15. Thêm git pull
+
 Lưu ý: Thực hành thường xuyên để nắm vững luồng làm việc cơ bản với Git.
